@@ -1,0 +1,26 @@
+{
+  "total_annotations": 110386,
+  "total_images": 25323,
+  "datasets": [
+    "persondetection"
+  ],
+  "splits": [
+    "train",
+    "valid",
+    "test"
+  ],
+  "classes": {
+    "unknown": 110386
+  },
+  "bbox_stats": {
+    "area_norm_mean": 0.07022815759292603,
+    "area_norm_median": 0.032958984375,
+    "aspect_ratio_mean": NaN
+  },
+  "quality_flags": {
+    "missing_images": 0,
+    "tiny_bboxes": 0,
+    "giant_bboxes": 0,
+    "background_images": 0
+  }
+}
